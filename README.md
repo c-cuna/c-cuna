@@ -5,7 +5,7 @@
 #### I have a passion for developer experience, clear documentation, and tools that make work easier for users and teams.
 
 ### Skillset
-[![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,js,nodejs,react,express,jest,jenkins,cpp,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,py,js,regex,github,git,mongodb,mysql,js,express,jest,jenkins,cpp,html,css)](https://skillicons.dev)
 <!--
 **c-cuna/c-cuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

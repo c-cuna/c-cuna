@@ -1,6 +1,4 @@
-## Hi there 👋
-
-My name is Chris, I'm a full-stack software engineer with 8+ years of experience
+<h1 align="center">Chris / c-cuna</h1>
 
 ### Main skills
 [![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,js,nodejs,react,express,jest,jenkins,cpp,html,css)](https://skillicons.dev)

@@ -3,7 +3,7 @@
 My name is Chris, I'm a full-stack software engineer with 8+ years of experience
 
 ### Main skills
-[![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,eclipse,js,nodejs,react,express,jest,jenkins,cpp,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,js,nodejs,react,express,jest,jenkins,cpp,html,css)](https://skillicons.dev)
 <!--
 **c-cuna/c-cuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

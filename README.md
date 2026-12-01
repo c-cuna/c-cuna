@@ -1,6 +1,5 @@
 <h1 align="center">Chris / c-cuna</h1>
 
-### Main skills
 [![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,js,nodejs,react,express,jest,jenkins,cpp,html,css)](https://skillicons.dev)
 <!--
 **c-cuna/c-cuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

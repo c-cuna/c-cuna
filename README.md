@@ -3,8 +3,6 @@
 #### Full-stack developer that likes building cool stuff
 #### I have a passion for improving developer experience, clear documentation, and tools that make work easier for users and teams.
 
-Freelance work? Let's talk :)
-
 #### Languages and Tools
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -19,6 +17,8 @@ Freelance work? Let's talk :)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+Freelance work? Let's talk :)
 <!--
 **c-cuna/c-cuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

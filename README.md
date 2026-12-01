@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+My name is Chris, I'm a full-stack software engineer with 8+ years of experience
 <!--
 **c-cuna/c-cuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
